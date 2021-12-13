@@ -22,5 +22,19 @@ Below you can see an screenshot of the annotation process.
 ![Annotation process](https://user-images.githubusercontent.com/25638055/145837580-881d5cdb-413b-48be-9cce-c0923e6c5c0f.png)
 
 
+# Methods and results
 
+### Methodology 
 
+# TODO: Fill in
+
+### Results
+
+# TODO: Fill in
+
+Initial results:
+
+![results](https://user-images.githubusercontent.com/25638055/145837854-1b097f16-e9a1-4406-8535-d56954c2faa8.png)
+![val_batch2_pred](https://user-images.githubusercontent.com/25638055/145837863-50c7bb31-1b11-497a-b86a-29bdbb5e19fa.jpg)
+
+To be continued...
