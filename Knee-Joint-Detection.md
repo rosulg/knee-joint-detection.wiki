@@ -19,5 +19,8 @@ Before any training can start, we need to have a dataset. The implementation of 
 Given that I only had X-ray images of the knee I needed to annotate the images myself. One great tool for that is the [VGG Image Annotator (VIA) tool]( https://www.robots.ox.ac.uk/~vgg/software/via/) that allows the user to draw different shapes on the images to mark the ROI. This data can then be exported as a JSON file. Unfortunately, this format is not suitable with the format required by the detection algorithm. That being said I have also provided scripts to convert the and match the annotations with the images and to transform it to the specified format.
 Below you can see an screenshot of the annotation process.
 
+![Annotation process](https://user-images.githubusercontent.com/25638055/145837580-881d5cdb-413b-48be-9cce-c0923e6c5c0f.png)
+
+
 
 
