@@ -59,6 +59,8 @@ As we can see from the command above the training was done for 150 epochs, the i
 
 The training was conducted using the GPU: “NVIDIA GeForce RTX 2080 Ti”.
 
+It should also be noted that the split train - 80%, test - 10% and validation - 10% was used.
+
 
 
 
