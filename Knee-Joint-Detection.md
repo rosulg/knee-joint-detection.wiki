@@ -5,12 +5,12 @@ Abstract — The   aim   of   this   project   is   to   provide a convolutional
 
 The nature of many medical diagnoses is that they tend to worsen as time goes on. Furthermore, if the medical condition is left untreated it may lead way to new health concerns. Early detection of these anomalies may provide a larger option pool of treatments or prevent a serious medical issue stemming from leaving the underlying medical condition untreated. For example, knee osteoarthritis (OA), which is a degenerative type of arthritis, is a significant reason for disability in people. To make matters worse, there are limited treatment options for late-stage osteoarthritis. Thus, detecting osteoarthritis early is critical to the patient’s long- term wellbeing. Computer vision (CV) has been applied in several fields and has proven its efficiency. For example, it is well known that CV has played an important role in the development of the automotive industry. By detecting traffic signs, lanes, etc. many modern cars have become safer and more autonomous. Many of the algorithms behind the successes in the automotive industry use techniques from the field of machine learning (ML).  That is why it is important to try and apply CV and ML in the field of medicine.
 
-
-# Dataset 
+# Methodology
+### Dataset 
 
 The OAI dataset consists of thousands of X-ray and magnetic resonance (MR) images that are available for public use. Many of the images also come with metadata, that states the condition of the knee. Using this data, it is possible to build a classifier that uses Kellgren–Lawrence (KL) grading system for knee osteoarthritis. The KL grading system has the lowest grade of zero, meaning no knee OA to all the way up to four - indicating severe knee OA. Clinically, it may be more efficient to train a classifier that is binary. This classifier would then classify everything as non-OA that is equal or less than one and as OA as everything that is equal or bigger than two.
 
-# Training a detection algorithm 
+### Training a detection algorithm 
 In order to have an automatic pipeline where the end user could just provide an X-ray image and receive the diagnoses, the detection of the region of interest (ROI) must be automatic. In this case the ROI is the knee joint. CNN neural networks have shown great results in object detection. One such network is the You Only Look Once (YOLO). In this project I have used an implementation of this network by https://github.com/ultralytics/yolov5 to train a modified version of it to detect knee joints.
 
 ### Annotation process
@@ -21,8 +21,46 @@ Below you can see an screenshot of the annotation process.
 
 ![Annotation process](https://user-images.githubusercontent.com/25638055/145837580-881d5cdb-413b-48be-9cce-c0923e6c5c0f.png)
 
+Part of Python script to convert exported data to the specified format
 
-# Methods and results
+```py
+    # convert to x, y to center x, y
+    x, y, w, h = bbox
+    bbox[0] = x + w / 2
+    bbox[1] = y + h / 2
+
+    # Normalize detection
+    img = cv2.imread(img_path)
+    width, height, _ = img.shape
+    normalized_bbox = [round(bbox[i] / width, 5) if i % 2 == 0 else round(bbox[i] / height, 5) for i in range(len(bbox))]
+```
+
+### Training the YOLOv5 model
+
+The [Ultralytics YOLOv5]( https://github.com/ultralytics/yolov5) repository provides multiple pretrained YOLO object detection architectures and models. The models are pretrained on the COCO dataset. As for the models then they are suffixed with an identifier denominating the size of the network. The suffixes range from n (nano) – x (extra large).
+
+#### Choosing the correct model
+
+As mentioned above then the suffixes give an idea how large of a network are you using. For real-time object-detection from video feeds for example you would probably gravitate towards the smaller models n (nano), s (small) as you would be more concerned about the GPU inference throughput. That being said, going with that decision you would lose accuracy as the number of trainable parameters is less than for the larger model. 
+
+As for this project, the problem that I am trying to solve is not concerned about performance at all. That is why I have decided to go with the largest model – that being YOLOv5x as it would give me most trainable parameters, hence hopefully the most accurate results.
+
+#### Training the model
+
+In order to train the model, the repository has provided us with a Python script.
+
+```py
+
+python train.py --img 416 --batch 16 --epochs 150 --data dataset.yml --weights yolov5x.pt –cache
+
+```
+
+As we can see from the command above the training was done for 150 epochs, the input for the network has to be in the format CHW (channels, height, width). With the ``--img 416`` flag we have specified the height and width as 416 pixels. This means that the annotated training data had to be resized to `416x416`. In addition, with the ``--weight`` flag we set that the weights from the training on the COCO dataset are used. This way we can take advantage of transfer learning.
+
+The training was conducted using the GPU: “NVIDIA GeForce RTX 2080 Ti”.
+
+
+
 
 ### Methodology 
 
