@@ -71,3 +71,14 @@ python val.py --data dataset.yml --weights our_best_weights.pt --img 416 --task 
 ```
 Here we specify that we want to measure the accuracy of our model on the test dataset and provide our weights that we received from the previous step – training the model.
 
+## Results
+
+### Training results
+
+
+### Test results
+
+
+## Conclusion
+
+
