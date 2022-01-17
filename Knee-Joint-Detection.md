@@ -84,7 +84,7 @@ Validation set batch result:
 
 Knee joint distribution:
 
-![distribution-of-knee-joints](https://user-images.githubusercontent.com/25638055/149830394-31c81c12-aeb5-4c98-b0c7-47c36bba982c.png)
+![distribution-of-knee-joints](https://user-images.githubusercontent.com/25638055/149830414-93f54889-2574-49c2-aa7a-86477f634b3c.jpg)
 
 ### Test results
 
