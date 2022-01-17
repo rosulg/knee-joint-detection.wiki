@@ -62,20 +62,12 @@ The training was conducted using the GPU: “NVIDIA GeForce RTX 2080 Ti”.
 
 It should also be noted that the split train - 80%, test - 10% and validation - 10% was used.
 
+#### Testing the model
 
+As mentioned above, the test set makes up 10% from the data available. In order to test our trained model we execute the following command:
 
+```py
+python val.py --data dataset.yml --weights our_best_weights.pt --img 416 --task test
+```
+Here we specify that we want to measure the accuracy of our model on the test dataset and provide our weights that we received from the previous step – training the model.
 
-### Methodology 
-
-# TODO: Fill in
-
-### Results
-
-# TODO: Fill in
-
-Initial results:
-
-![results](https://user-images.githubusercontent.com/25638055/145837854-1b097f16-e9a1-4406-8535-d56954c2faa8.png)
-![val_batch2_pred](https://user-images.githubusercontent.com/25638055/145837863-50c7bb31-1b11-497a-b86a-29bdbb5e19fa.jpg)
-
-To be continued...
