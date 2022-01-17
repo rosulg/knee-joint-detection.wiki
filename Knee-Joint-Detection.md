@@ -75,9 +75,27 @@ Here we specify that we want to measure the accuracy of our model on the test da
 
 ### Training results
 
+Results from training:
+
+![training](https://user-images.githubusercontent.com/25638055/149830394-31c81c12-aeb5-4c98-b0c7-47c36bba982c.png)
+
+Validation set batch result:
+![validation-set-result](https://user-images.githubusercontent.com/25638055/149832193-ec458e3d-83f4-4623-8bc3-def5940be795.jpeg)
+
+Knee joint distribution:
+
+![distribution-of-knee-joints](https://user-images.githubusercontent.com/25638055/149830394-31c81c12-aeb5-4c98-b0c7-47c36bba982c.png)
 
 ### Test results
 
+![test-set-result](https://user-images.githubusercontent.com/25638055/149832182-134d56ca-7896-493f-8719-1754e62a88ff.jpeg)
+
+**mAP@.5**: 0.995
+
+**mAP@.5:.95**: 0.839
+
+Total number of images: 45 
+Total number of labels: 90
 
 ## Conclusion
 
