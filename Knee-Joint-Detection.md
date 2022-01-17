@@ -1,6 +1,6 @@
 Abstract — The   aim   of   this   project   is   to   provide a convolutional  neural  network (CNN) approach in detecting knee joints in the field of radiography. This method consists of using the Osteoarthritis Initiative (OAI) database, which is available for public access at http://www.oai.ucsf.edu/. This dataset is then annotated and used to train a CNN that is capable of detecting knee joints from X-ray images with high accuracy. The larger idea is then to use the detected knee joints, crop the region of interests and feed the regions into a classifier to classify a knee either of having osteoarthritis or no. However, classification will not be part of this project.
 
-![Detections](https://drive.google.com/file/d/10TnA7lRofhWZCQPDw17tDu-qqW9iMTRu/view?usp=sharing)
+![Detections](https://user-images.githubusercontent.com/25638055/149831126-fd856f00-6d19-4808-a2bc-a7692ec8c1f0.gif)
 
 # Introduction
 
