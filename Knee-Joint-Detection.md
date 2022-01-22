@@ -82,14 +82,23 @@ Results from training:
 
 ![training](https://user-images.githubusercontent.com/25638055/149830394-31c81c12-aeb5-4c98-b0c7-47c36bba982c.png)
 
-Validation set batch result:
+#### Excerpt of validation batch results
+
+The first **four** columns display the bounding boxes obtained from the annotation process. The other half of the image are the predicted bounding boxes.
+
 ![validation-set-result](https://user-images.githubusercontent.com/25638055/149832193-ec458e3d-83f4-4623-8bc3-def5940be795.jpeg)
 
-Knee joint distribution:
+#### Knee joint distribution
+
+Distribution of the knee joints in the images used for training. One remark from here is that most of the knees are at the center of the image.
 
 ![distribution-of-knee-joints](https://user-images.githubusercontent.com/25638055/149830414-93f54889-2574-49c2-aa7a-86477f634b3c.jpg)
 
 ### Test results
+
+#### Excerpt of test batch results
+
+The first **four** columns display the bounding boxes obtained from the annotation process. The other half of the image are the predicted bounding boxes.
 
 ![test-set-result](https://user-images.githubusercontent.com/25638055/149832182-134d56ca-7896-493f-8719-1754e62a88ff.jpeg)
 
