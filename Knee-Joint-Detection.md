@@ -120,4 +120,4 @@ The aim of this project was to review how computer vision and machine learning t
 In conclusion, this project demonstrates how using computer vision and machine learning techniques in the field of radiography can lead to successful automation of various medical diagnoses pipelines. This project provided data annotations for training and weights for the YOLOv5x model that now can be used to detect knee joints from X-ray images. The mean average precision achieved (mAP) with the intersection over union cutoff at 50% was 99.5. However, mAP at ranges from 50% to 95% yielded the accuracy of **83.9%**. This most certainly can be increased with more training and data as reading from the available literature shows that an accuracy over 95% can be obtained.
 
 
-
+^Annotated dataset for training, best weights and model used can be found [here](https://drive.google.com/drive/folders/1WSK5pXRZIYQ3vZSWHsio9g25dKFBS9Br?usp=sharing)^
