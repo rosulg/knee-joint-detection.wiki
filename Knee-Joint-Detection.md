@@ -56,11 +56,14 @@ python train.py --img 416 --batch 16 --epochs 150 --data dataset.yml --weights y
 
 ```
 
-As we can see from the command above the training was done for 150 epochs, the input for the network has to be in the format CHW (channels, height, width). With the ``--img 416`` flag we have specified the height and width as 416 pixels. This means that the annotated training data had to be resized to `416x416`. In addition, with the ``--weight`` flag we set that the weights from the training on the COCO dataset are used. This way we can take advantage of transfer learning.
+As we can read from the command above, the training was done for 150 epochs. Note that the input for the network has to be in the format ``CHW`` (channels, height, width). With the flag ``--img``, we have specified the height and width as 416 pixels. This means that the annotated training data has to be resized to `416x416`. In addition, with the ``--weight`` flag we set that the weights from the training on the COCO dataset are used. This way we can take advantage of transfer learning.
 
 The training was conducted using the GPU: “NVIDIA GeForce RTX 2080 Ti”.
 
-It should also be noted that the split train - 80%, test - 10% and validation - 10% was used.
+It should also be noted that the following data split was used:
+- train - 80%
+- test - 10%
+- validation - 10%
 
 #### Testing the model
 
