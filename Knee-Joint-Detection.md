@@ -105,7 +105,7 @@ Total number of labels: 90
 The aim of this project was to review how computer vision and machine learning techniques can be applied in the field of medical radiography. The technique used was applying a CNN to detect knee joints from X-ray images. 
 
 
-In conclusion, this project demonstrates how using computer vision and machine learning techniques in the field of radiography can lead to successful automation of various medical diagnoses pipelines. This project provided data annotations for training and weights for the YOLOv5x model that now can be used to detect knee joints from X-ray images. The mean average precision achieved (mAP) with the intersection over union cutoff at 50% was 99.5. However, mAP at ranges from 50% to 95% yielded the accuracy of 83.9%. This most certainly can be increased with more training and data as reading from the available literature shows that an accuracy over 95% can be obtained.
+In conclusion, this project demonstrates how using computer vision and machine learning techniques in the field of radiography can lead to successful automation of various medical diagnoses pipelines. This project provided data annotations for training and weights for the YOLOv5x model that now can be used to detect knee joints from X-ray images. The mean average precision achieved (mAP) with the intersection over union cutoff at 50% was 99.5. However, mAP at ranges from 50% to 95% yielded the accuracy of **83.9%**. This most certainly can be increased with more training and data as reading from the available literature shows that an accuracy over 95% can be obtained.
 
 
 
