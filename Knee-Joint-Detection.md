@@ -67,12 +67,12 @@ It should also be noted that the following data split was used:
 
 #### Testing the model
 
-As mentioned above, the test set makes up 10% from the data available. In order to test our trained model we execute the following command:
+The test set makes up 10% from the data available. In order to test our trained model we execute the following command:
 
 ```py
 python val.py --data dataset.yml --weights our_best_weights.pt --img 416 --task test
 ```
-Here we specify that we want to measure the accuracy of our model on the test dataset and provide our weights that we received from the previous step – training the model.
+Here we specify that we want to measure the accuracy of our model on the test dataset and provide our weights that we received from the previous step, which was training the model.
 
 ## Results
 
