@@ -102,11 +102,14 @@ The first **four** columns display the bounding boxes obtained from the annotati
 
 ![test-set-result](https://user-images.githubusercontent.com/25638055/149832182-134d56ca-7896-493f-8719-1754e62a88ff.jpeg)
 
+##### Metrics obtained from test
+
 **mAP@.5**: 0.995
 
 **mAP@.5:.95**: 0.839
 
 Total number of images: 45 
+
 Total number of labels: 90
 
 ## Conclusion
