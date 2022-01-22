@@ -38,11 +38,11 @@ Part of Python script to convert exported data to the specified format
 
 ### Training the YOLOv5 model
 
-The [Ultralytics YOLOv5]( https://github.com/ultralytics/yolov5) repository provides multiple pretrained YOLO object detection architectures and models. The models are pretrained on the COCO dataset. As for the models then they are suffixed with an identifier denominating the size of the network. The suffixes range from n (nano) – x (extra large).
+The [Ultralytics YOLOv5]( https://github.com/ultralytics/yolov5) repository provides multiple pretrained YOLO object detection architectures and models. The models are pretrained on the COCO dataset. As for the models, then they are suffixed with an identifier denominating the size of the network. The suffixes range from n (nano) – x (extra large).
 
 #### Choosing the correct model
 
-As mentioned above then the suffixes give an idea how large of a network are you using. For real-time object-detection from video feeds for example you would probably gravitate towards the smaller models n (nano), s (small) as you would be more concerned about the GPU inference throughput. That being said, going with that decision you would lose accuracy as the number of trainable parameters is less than for the larger model. 
+As mentioned above, the suffixes give the user an idea how large of a network the user is using. For real-time object-detection from video feeds for example you would probably gravitate towards the smaller models n (nano), s (small) as you would be more concerned about the GPU inference throughput. That being said, going with that decision you would lose accuracy as the number of trainable parameters is less than for the larger model. 
 
 As for this project, the problem that I am trying to solve is not concerned about performance at all. That is why I have decided to go with the largest model – that being YOLOv5x as it would give me most trainable parameters, hence hopefully the most accurate results.
 
